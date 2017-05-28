@@ -2,7 +2,6 @@
 - Arduino IDE
 
 # _**COMPONENTI NECESSARI PER LA CREAZIONE DEL PROGETTO:**_
-
 # **Componenti necessari per impianto semaforico:**
 * scheda Arduino;
 * led rossi;
