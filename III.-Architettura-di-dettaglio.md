@@ -32,4 +32,4 @@ Il database contiene una tabella che io ho chiamato "users", la quale ha gli att
 * phone.
 
 ----------------------------------------------------------------------
-Tutto ciò serve per effettuare l'accesso o registrarsi per accedere alla tesina; nel caso in cui i dati sono esistenti si può accedere direttamente, in caso contrario bisogna registrarsi o l'accesso non si potrà effettuare.
+Tutto ciò serve per registrarsi o/e accedere alla tesina; nel caso in cui i dati siano esistenti si può accedere direttamente, in caso contrario bisogna registrarsi o l'accesso non si potrà effettuare.
