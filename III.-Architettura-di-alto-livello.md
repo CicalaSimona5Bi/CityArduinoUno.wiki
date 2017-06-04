@@ -15,7 +15,7 @@ E' possibile registrarsi se non si possiede un'account, i dati emessi saranno in
 ---------------------------------------------------------------------------------------------------------
 # Pagina index:
 
-È la pagina del sito, da cui è possibile accedere a tutti gli altri collegamenti (per l'esposizione della tesina):
+# È la pagina del sito, da cui è possibile accedere a tutti gli altri collegamenti (per l'esposizione della tesina):
 
 * Mole Antonelliana:
 
