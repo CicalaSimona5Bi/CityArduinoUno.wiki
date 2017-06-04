@@ -20,7 +20,7 @@ CREATE TABLE `users` (
 
   `status` enum('1','0') COLLATE utf8_unicode_ci NOT NULL DEFAULT '1'
 
-) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+   ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 ----------------------------------------------------------------------
 Contiene una tabella che io ho chiamato "users", la quale ha gli attributi:
 * id, chiave primaria (P.K.);
