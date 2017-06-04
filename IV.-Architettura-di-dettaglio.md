@@ -20,7 +20,8 @@ CREATE TABLE `users` (
 
   `status` enum('1','0') COLLATE utf8_unicode_ci NOT NULL DEFAULT '1'
 
-   ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
 ----------------------------------------------------------------------
 Contiene una tabella che io ho chiamato "users", la quale ha gli attributi:
 * id, chiave primaria (P.K.);
@@ -29,5 +30,6 @@ Contiene una tabella che io ho chiamato "users", la quale ha gli attributi:
 * email;
 * password;
 * phone.
+
 ----------------------------------------------------------------------
 Tutto ciò serve per effettuare l'accesso o registrarsi per accedere alla tesina; nel caso in cui i dati sono esistenti si può accedere direttamente, in caso contrario bisogna registrarsi o l'accesso non si potrà effettuare.
