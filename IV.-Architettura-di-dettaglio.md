@@ -1,4 +1,4 @@
-La creazione del database avverrà tramite il seguente codice:
+# **La creazione del database avverrà tramite il seguente codice:**
 
 CREATE TABLE `users` (
 
