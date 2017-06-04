@@ -23,7 +23,7 @@ CREATE TABLE `users` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
 
 ----------------------------------------------------------------------
-Contiene una tabella che io ho chiamato "users", la quale ha gli attributi:
+Il database contiene una tabella che io ho chiamato "users", la quale ha gli attributi:
 * id, chiave primaria (P.K.);
 * first_name;
 * last_name;
