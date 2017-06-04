@@ -48,4 +48,4 @@ Permette la visualizzazione delle informazioni inerenti all'argomento del titolo
 * Matematica:
 Permette la visualizzazione delle informazioni inerenti all'argomento del titolo.
 
-Visualizza questo URL per tutti i codici: [https://github.com/CicalaSimona5Bi/CityArduinoUno/tree/CicalaSimona5Bi-patch-esempio3](SitoTesina)
+Visualizza questo URL per tutti i codici: [SitoTesina](https://github.com/CicalaSimona5Bi/CityArduinoUno/tree/CicalaSimona5Bi-patch-esempio3)
