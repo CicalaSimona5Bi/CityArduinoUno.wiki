@@ -31,6 +31,10 @@ Il database contiene una tabella che io ho chiamato "users", la quale ha gli att
 * password;
 * phone.
 
+----------------------------------------------------
+Tutte le altre informazioni si possono trovare nell'architettura di "Alto livello" 
+[visualizza](https://github.com/CicalaSimona5Bi/CityArduinoUno/wiki/IV.-Architettura-di-alto-livello)
+
 ----------------------------------------------------------------------
 Tutto ciò serve per registrarsi o/e accedere alla tesina; nel caso in cui i dati siano esistenti si può accedere direttamente, in caso contrario bisogna registrarsi o l'accesso non si potrà effettuare.
 
